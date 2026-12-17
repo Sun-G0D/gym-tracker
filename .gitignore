@@ -1,0 +1,12 @@
+node_modules
+dist
+dev-dist
+test-results
+playwright-report
+*.local
+
+# Personal workout data. Kept on this computer only, never pushed.
+upper-log.txt
+history/
+gym-backup-*.json
+gym-sets-*.csv
